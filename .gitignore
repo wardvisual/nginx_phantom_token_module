@@ -57,3 +57,5 @@ cmake-build-debug
 nginx-*.tar.gz*
 nginx-*/
 t/servroot
+config.bat
+node_modules
